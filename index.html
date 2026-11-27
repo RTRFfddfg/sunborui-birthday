@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160f2d">
+<title>孙博瑞生日快乐！</title>
+<style>
+:root{--gold:#ffe3a1;--pink:#ff9fc8;--violet:#b9a1ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:#fff;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(ellipse at 50% 15%,#55316d 0%,#24183e 42%,#100d22 100%)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.45;background-image:radial-gradient(2px 2px at 20px 30px,#fff 98%,transparent),radial-gradient(1px 1px at 80px 110px,#ffe6a8 98%,transparent),radial-gradient(1.5px 1.5px at 150px 70px,#fff 98%,transparent);background-size:190px 160px;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.9;transform:translateY(-8px)}}
+.wrap{position:relative;z-index:1;max-width:900px;margin:auto;padding:28px 20px 70px;text-align:center}
+.topline{letter-spacing:.35em;font-size:11px;color:#f8dba8;margin:18px 0 26px}
+.hero{position:relative;padding:48px 18px 34px;border:1px solid #ffffff30;border-radius:30px;background:linear-gradient(145deg,#ffffff13,#ffffff05);box-shadow:0 25px 90px #05020d80;backdrop-filter:blur(8px)}
+.kicker{font-size:clamp(12px,2vw,15px);letter-spacing:.28em;color:#f6d7aa}
+h1{font-size:clamp(42px,10vw,88px);line-height:1.2;margin:20px 0 12px;font-weight:900;letter-spacing:.06em;background:linear-gradient(100deg,#fff5cf,#ffb9d5 45%,#d8c7ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 5px 20px #ffb9d555)}
+.subtitle{color:#eadff5;font-size:clamp(14px,3vw,18px);letter-spacing:.12em}
+.rule{width:74px;height:2px;margin:27px auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.message{max-width:620px;margin:0 auto;color:#f1eafa;line-height:2;font-size:15px}
+button{border:0;cursor:pointer;color:#38203c;font-size:15px;font-weight:800;letter-spacing:.08em;padding:15px 28px;border-radius:999px;background:linear-gradient(100deg,#ffe8ad,#ffb8d4);box-shadow:0 8px 28px #ffb5d44d;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-3px);box-shadow:0 12px 35px #ffb5d477}
+.actions{margin-top:28px}
+#surprise{display:none;margin:24px auto 0;max-width:560px;padding:20px;border-radius:18px;background:#ffffff12;border:1px solid #ffffff30;color:#fff0cf;line-height:1.9;animation:pop .5s ease both}
+#surprise.show{display:block}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+.cake{font-size:76px;margin:26px 0 4px;filter:drop-shadow(0 8px 18px #ffb2d755);animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.details{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}
+.tile{padding:19px 12px;border-radius:18px;border:1px solid #ffffff24;background:#ffffff0b}
+.tile b{display:block;color:var(--gold);font-size:22px;margin-bottom:7px}
+.tile span{font-size:12px;color:#d8cde8;letter-spacing:.08em}
+.footer{margin-top:38px;color:#bdb0d1;font-size:12px;letter-spacing:.16em}
+.balloon{position:fixed;z-index:0;width:54px;height:68px;border-radius:50% 50% 46% 46%;opacity:.75;filter:drop-shadow(0 8px 14px #0003);animation:float 7s ease-in-out infinite}
+.balloon:after{content:"";position:absolute;left:50%;bottom:-35px;width:1px;height:38px;background:#ffffff70}
+.b1{left:5%;top:18%;background:linear-gradient(135deg,#ffb4d4,#d64e91);transform:rotate(-10deg)}
+.b2{right:7%;top:26%;background:linear-gradient(135deg,#ffe9a9,#d89b39);animation-delay:1.4s}
+.b3{left:12%;bottom:13%;background:linear-gradient(135deg,#c9b7ff,#8063cf);animation-delay:2.2s}
+.b4{right:12%;bottom:10%;background:linear-gradient(135deg,#9de7e0,#399caa);animation-delay:.8s}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -22px}}
+.confetti{position:fixed;top:-15px;width:8px;height:13px;z-index:5;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.2}}
+@media(max-width:600px){.wrap{padding:18px 14px 50px}.hero{padding:38px 16px 30px}.details{gap:8px}.tile{padding:15px 6px}.tile b{font-size:18px}.balloon{transform:scale(.7)}}
+</style>
+</head>
+<body>
+<div class="balloon b1"></div><div class="balloon b2"></div><div class="balloon b3"></div><div class="balloon b4"></div>
+<main class="wrap">
+  <div class="topline">✦ A DAY FULL OF MAGIC ✦</div>
+  <section class="hero">
+    <div class="kicker">TODAY IS YOUR SPECIAL DAY</div>
+    <h1>孙博瑞<br>生日快乐！</h1>
+    <div class="subtitle">愿所有美好，都如期而至。</div>
+    <div class="rule"></div>
+    <p class="message">新的一岁，愿你有探索世界的勇气，<br>有奔赴热爱的自由，也有把平凡日子过成闪光时刻的能力。<br>愿前路有惊喜，身边有朋友，心中有热爱。</p>
+    <div class="cake">🎂</div>
+    <div class="actions"><button id="surpriseBtn">拆开你的生日惊喜 ✨</button></div>
+    <div id="surprise">🎉 惊喜送达！<br><strong style="font-size:22px;color:#ffe3a1">孙博瑞，生日快乐！</strong><br>愿你新的一岁，快乐不止今天，精彩不止此刻！</div>
+  </section>
+  <section class="details">
+    <div class="tile"><b>✦ 好运</b><span>每一天都有新期待</span></div>
+    <div class="tile"><b>♡ 快乐</b><span>把喜欢的事做到尽兴</span></div>
+    <div class="tile"><b>☼ 闪耀</b><span>走自己的精彩旅程</span></div>
+  </section>
+  <div class="footer">MADE WITH LOVE · HAPPY BIRTHDAY, SUN BORUI</div>
+</main>
+<script>
+const btn=document.getElementById('surpriseBtn');
+const surprise=document.getElementById('surprise');
+btn.addEventListener('click',()=>{
+  surprise.classList.toggle('show');
+  btn.textContent=surprise.classList.contains('show')?'再放一次彩纸 ✨':'拆开你的生日惊喜 ✨';
+  burst();
+});
+function burst(){
+  const colors=['#ffe3a1','#ff9fc8','#b9a1ff','#9de7e0','#ffffff'];
+  for(let i=0;i<90;i++){
+    const p=document.createElement('i');p.className='confetti';
+    p.style.left=Math.random()*100+'vw';p.style.background=colors[Math.floor(Math.random()*colors.length)];
+    p.style.animationDuration=(2.5+Math.random()*3)+'s';p.style.animationDelay=(Math.random()*.7)+'s';
+    p.style.transform=`rotate(${Math.random()*360}deg)`;document.body.appendChild(p);
+    setTimeout(()=>p.remove(),6500);
+  }
+}
+window.addEventListener('load',()=>setTimeout(burst,500));
+</script>
+</body>
+</html>
